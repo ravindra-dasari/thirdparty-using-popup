@@ -1,0 +1,13 @@
+.about-container {
+  background-color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.about-image {
+  width: 90%;
+  max-width: 500px;
+  margin-top: 40px;
+}
